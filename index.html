@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Task 2 Prep Center</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Premium Sticky Navigation Bar -->
+    <nav class="navbar navbar-expand-xl navbar-custom py-3">
+        <div class="container">
+            <a class="navbar-brand brand-logo d-flex align-items-center" href="#">
+                <i class="bi bi-mortarboard-fill me-2"></i>
+                <span>IELTS Writing Task 2 Prep</span>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-xl-0">
+                    <li class="nav-item mx-1">
+                        <a class="nav-link nav-link-custom active" href="#" data-target="dashboard">
+                            <i class="bi bi-grid-1x2-fill me-1"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link nav-link-custom" href="#" data-target="phrases">
+                            <i class="bi bi-chat-text-fill me-1"></i> Connectors Hub
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link nav-link-custom" href="#" data-target="blueprints">
+                            <i class="bi bi-file-earmark-ruled-fill me-1"></i> Essay Blueprints
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link nav-link-custom" href="#" data-target="sandbox">
+                            <i class="bi bi-pen-fill me-1"></i> Idea Lab & Sandbox
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center mt-3 mt-xl-0">
+                    <button class="btn btn-outline-secondary btn-sm rounded-circle me-3" id="themeToggle" style="width: 38px; height: 38px;">
+                        <i class="bi bi-sun" id="themeIcon"></i>
+                    </button>
+                    <span class="badge bg-info px-3 py-2 text-uppercase font-monospace tracking-wide">Target Band 8.0+</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="container my-5">
+
+        <!-- 1. DASHBOARD SECTION -->
+        <section id="dashboardSection" class="app-section">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold text-gradient mb-2">Master IELTS Writing Task 2</h1>
+                    <p class="lead text-secondary">একটি একক ও স্বয়ংসম্পূর্ণ প্ল্যাটফর্ম, যেখানে আপনি টাস্ক ২ এর ধারণা তৈরি করা, সঠিক লিঙ্ক শব্দ ব্যবহার করা এবং সম্পূর্ণ রচনা লেখার প্র্যাকটিস করতে পারবেন।</p>
+                </div>
+                <div class="col-lg-4 text-end d-none d-lg-block">
+                    <i class="bi bi-quote text-info opacity-25" style="font-size: 8rem; line-height: 0;"></i>
+                </div>
+            </div>
+
+            <!-- Features Cards Grid -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="custom-card">
+                        <div class="fs-1 text-info mb-3"><i class="bi bi-chat-right-quote"></i></div>
+                        <h4 class="fw-bold mb-2">১. কানেক্টর হাব</h4>
+                        <p class="text-secondary small mb-3">৯টি ক্যাটাগরির বাক্য সংযোগকারী লিঙ্ক শব্দগুলো মুখস্থ করুন। এর সঠিক ব্যবহার আপনার স্কোর বাড়াতে সাহায্য করবে।</p>
+                        <button class="btn btn-sm btn-outline-info w-100 mt-2" onclick="showSection('phrases')">অনুশীলন শুরু করুন</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="custom-card">
+                        <div class="fs-1 text-success mb-3"><i class="bi bi-file-earmark-text"></i></div>
+                        <h4 class="fw-bold mb-2">২. পাঁচ প্রকার এসে ব্লুপ্রিন্ট</h4>
+                        <p class="text-secondary small mb-3">Opinion, Discussion সহ ৫টি কমন প্রশ্নের সম্পূর্ণ কাঠামো এবং সময় বণ্টনের দিকনির্দেশনা দেখে নিন।</p>
+                        <button class="btn btn-sm btn-outline-success w-100 mt-2" onclick="showSection('blueprints')">কাঠামো দেখুন</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="custom-card">
+                        <div class="fs-1 text-warning mb-3"><i class="bi bi-lightbulb"></i></div>
+                        <h4 class="fw-bold mb-2">৩. আইডিয়া ল্যাব এবং স্যান্ডবক্স</h4>
+                        <p class="text-secondary small mb-3">১০টি প্রধান টপিকের ৫০টি প্রশ্নের পক্ষে-বিপক্ষে আইডিয়া, শব্দভাণ্ডার শিখুন এবং একই সাথে লাইভ টাইমার দিয়ে লিখুন।</p>
+                        <button class="btn btn-sm btn-outline-warning w-100 mt-2" onclick="showSection('sandbox')">আইডিয়া জেনারেট করুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips & Strategies -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="p-4 bg-secondary-subtle border rounded-4">
+                        <h4 class="fw-bold text-primary mb-3"><i class="bi bi-info-circle-fill me-2"></i>গুরুত্বপূর্ণ টিপস (IELTS Exam Guide):</h4>
+                        <ul class="text-secondary mb-0 py-1 lh-lg">
+                            <li><strong>শব্দ সীমা:</strong> রচনায় কমপক্ষে ২৫০ শব্দ হতে হবে। এর নিচে লিখলে পেনাল্টি পাবেন।</li>
+                            <li><strong>কানেক্টর ও লিঙ্ক শব্দ:</strong> অতিরিক্ত লিঙ্ক শব্দ ব্যবহার করবেন না। প্রতি প্যারাগ্রাফে মানানসই ও বৈচিত্র্যময় কানেক্টর ব্যবহার করুন।</li>
+                            <li><strong>আইডিয়া জেনারেশন:</strong> ৪টি ক্যাটাগরিতে (Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range) স্কোর বিবেচনা করা হয়। তাই লেখার আগে আইডিয়া স্পষ্ট করুন।</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. CONNECTORS HUB SECTION -->
+        <section id="phrasesSection" class="app-section d-none">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+                <div>
+                    <h2 class="fw-bold text-info"><i class="bi bi-chat-text me-2"></i>Important Connecting Phrases</h2>
+                    <p class="text-secondary mb-0">শব্দ সংযোগকারীর সঠিক প্রয়োগ আপনার রচনার Coherence এবং Cohesion স্কোর বাড়াবে।</p>
+                </div>
+                <div class="d-flex gap-2">
+                    <input type="text" class="form-control" id="connectorSearchInput" placeholder="Search phrase..." style="max-width: 250px;">
+                </div>
+            </div>
+
+            <!-- Categories filters -->
+            <div class="d-flex flex-wrap gap-2 mb-4">
+                <button class="btn btn-outline-secondary cat-filter-btn active" data-cat="all">All Connectors</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="adding">Adding Ideas</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="example">Giving Examples</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="contrast">Contrasting Ideas</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="reason">Giving Reasons</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="result">Showing Results</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="opinion">Expressing Opinion</button>
+                <button class="btn btn-outline-secondary cat-filter-btn" data-cat="conclusion">Concluding</button>
+            </div>
+
+            <!-- Phrases Grid -->
+            <div class="row" id="phrasesGridContainer">
+                <!-- Dynamically loaded via JavaScript -->
+            </div>
+        </section>
+
+        <!-- 3. ESSAY BLUEPRINTS SECTION -->
+        <section id="blueprintsSection" class="app-section d-none">
+            <h2 class="fw-bold text-success mb-2"><i class="bi bi-file-earmark-ruled me-2"></i>Essay Structure Blueprints</h2>
+            <p class="text-secondary mb-4">IELTS রাইটিং টাস্ক ২ এ সবচেয়ে বেশি আসা ৫ প্রকার প্রশ্নের আদেশ কাঠামো।</p>
+
+            <div class="row">
+                <!-- Sidebar Buttons -->
+                <div class="col-lg-4 mb-4">
+                    <div class="list-group list-group-custom">
+                        <button type="button" class="list-group-item list-group-item-action blueprint-btn active" data-type="opinion" onclick="renderEssayBlueprint('opinion')">
+                            1. Opinion Essay (Agree/Disagree)
+                        </button>
+                        <button type="button" class="list-group-item list-group-item-action blueprint-btn" data-type="discussion" onclick="renderEssayBlueprint('discussion')">
+                            2. Discussion Essay (Discuss Both Views)
+                        </button>
+                        <button type="button" class="list-group-item list-group-item-action blueprint-btn" data-type="advantages" onclick="renderEssayBlueprint('advantages')">
+                            3. Advantages & Disadvantages
+                        </button>
+                        <button type="button" class="list-group-item list-group-item-action blueprint-btn" data-type="problem" onclick="renderEssayBlueprint('problem')">
+                            4. Problem & Solution
+                        </button>
+                        <button type="button" class="list-group-item list-group-item-action blueprint-btn" data-type="double" onclick="renderEssayBlueprint('double')">
+                            5. Double Question (Two-Part)
+                        </button>
+                    </div>
+                    
+                    <div class="mt-4 p-3 bg-secondary-subtle border rounded-3 text-secondary small">
+                        <i class="bi bi-lightbulb-fill text-warning me-1"></i>
+                        <strong>টিপস:</strong> রচনার ভূমিকা (Introduction) এবং উপসংহার (Conclusion) প্যারাগ্রাফে আপনার মূল অভিমত বা থিসিস স্টেটমেন্ট অবশ্যই স্পষ্ট ভাষায় উল্লেখ করুন।
+                    </div>
+                </div>
+
+                <!-- Structural timeline detail -->
+                <div class="col-lg-8">
+                    <div class="custom-card">
+                        <h3 class="fw-bold text-info" id="blueprintTitle">Opinion Essay</h3>
+                        <p class="text-secondary" id="blueprintDesc">Description of essay type</p>
+                        <hr>
+                        
+                        <div id="blueprintStepsContainer">
+                            <!-- Populated dynamically -->
+                        </div>
+
+                        <div class="alert alert-info mt-4 mb-0">
+                            <i class="bi bi-info-circle-fill me-2"></i>
+                            <span id="blueprintTips">Advice tips</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. IDEA LAB & WRITING SANDBOX SECTION -->
+        <section id="sandboxSection" class="app-section d-none">
+            <div class="row">
+                <!-- Left Sidebar: Topics and Prompts -->
+                <div class="col-lg-4 mb-4">
+                    <div class="custom-card p-3 mb-3">
+                        <h5 class="fw-bold mb-3 text-info"><i class="bi bi-list-task me-2"></i>১০টি প্রধান টপিক</h5>
+                        <div class="list-group list-group-custom" id="topicsListMenu">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="custom-card p-3" style="max-height: 400px; overflow-y: auto;">
+                        <h5 class="fw-bold mb-3 text-success"><i class="bi bi-question-circle me-2"></i>আইডিয়া ব্যাংক ও প্রম্পটসমূহ</h5>
+                        <div id="topicPromptsContainer">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Sandbox writing and interactive guidance -->
+                <div class="col-lg-8">
+                    <div class="custom-card mb-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+                            <h4 class="fw-bold text-warning mb-0"><i class="bi bi-award-fill me-1"></i> Active Practice Prompt</h4>
+                            <span class="badge bg-primary text-capitalize px-3 py-2 fs-6 font-monospace" id="promptTypeDisplay">Opinion Essay</span>
+                        </div>
+                        <p id="sandboxPromptDisplay" class="fw-semibold text-secondary p-3 bg-secondary-subtle border rounded-3 mb-0" style="font-size: 1.05rem; line-height: 1.5;">
+                            Select a topic and prompt from the sidebar to load it here and begin.
+                        </p>
+                    </div>
+
+                    <!-- Refactored Interactive Tabs Board -->
+                    <div class="custom-card mb-4" id="sandboxIdeasContainer">
+                        <!-- Navigation tabs -->
+                        <ul class="nav nav-pills mb-3 flex-nowrap overflow-x-auto pb-1" id="sandboxInfoTabs" role="tablist" style="-webkit-overflow-scrolling: touch;">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active btn-sm" id="tab-brainstorm-tab" data-bs-toggle="pill" data-bs-target="#tab-brainstorm" type="button" role="tab" aria-controls="tab-brainstorm" aria-selected="true">
+                                    <i class="bi bi-lightbulb-fill me-1"></i> Brainstorm Board
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link btn-sm" id="tab-essay-tab" data-bs-toggle="pill" data-bs-target="#tab-essay" type="button" role="tab" aria-controls="tab-essay" aria-selected="false">
+                                    <i class="bi bi-file-earmark-check-fill me-1"></i> Model Essay
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link btn-sm" id="tab-breakdown-tab" data-bs-toggle="pill" data-bs-target="#tab-breakdown" type="button" role="tab" aria-controls="tab-breakdown" aria-selected="false">
+                                    <i class="bi bi-diagram-3-fill me-1"></i> Essay Breakdown
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link btn-sm" id="tab-vocab-tab" data-bs-toggle="pill" data-bs-target="#tab-vocab" type="button" role="tab" aria-controls="tab-vocab" aria-selected="false">
+                                    <i class="bi bi-book-half me-1"></i> Vocabulary Bank
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="sandboxInfoTabsContent">
+                            <!-- Brainstorm Tab -->
+                            <div class="tab-pane fade show active" id="tab-brainstorm" role="tabpanel" aria-labelledby="tab-brainstorm-tab">
+                                <div class="text-center text-muted py-3">Select a prompt to view brainstorm ideas.</div>
+                            </div>
+                            <!-- Model Essay Tab -->
+                            <div class="tab-pane fade" id="tab-essay" role="tabpanel" aria-labelledby="tab-essay-tab">
+                                <div class="text-center text-muted py-3">Select a prompt to view the sample answer.</div>
+                            </div>
+                            <!-- Breakdown Tab -->
+                            <div class="tab-pane fade" id="tab-breakdown" role="tabpanel" aria-labelledby="tab-breakdown-tab">
+                                <div class="text-center text-muted py-3">Select a prompt to view the structural breakdown.</div>
+                            </div>
+                            <!-- Vocab Bank Tab -->
+                            <div class="tab-pane fade" id="tab-vocab" role="tabpanel" aria-labelledby="tab-vocab-tab">
+                                <div class="text-center text-muted py-3">Select a prompt to view the vocabulary list.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Split Layout: Writing Area + Checklist -->
+                    <div class="row">
+                        <!-- Writing Pad -->
+                        <div class="col-md-8 mb-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+                                <span class="fw-bold"><i class="bi bi-pencil-square me-1"></i> Writing Board</span>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fs-5 font-monospace text-info me-2" id="timerDisplay">40:00</span>
+                                    <button class="btn btn-info btn-sm px-3" id="startTimerBtn"><i class="bi bi-play-fill"></i> Start Timer</button>
+                                    <button class="btn btn-outline-secondary btn-sm" id="resetTimerBtn"><i class="bi bi-arrow-counterclockwise"></i> Reset</button>
+                                </div>
+                            </div>
+                            
+                            <textarea id="sandboxTextarea" class="sandbox-textarea mb-3" placeholder="Start typing your essay here..."></textarea>
+                            
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <div class="metric-box">
+                                        <div class="metric-value" id="wordCounter">0</div>
+                                        <div class="metric-label">Words Counted</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="metric-box">
+                                        <div class="metric-value text-success" id="usedConnectorsCounter">0</div>
+                                        <div class="metric-label">Used Connectors</div>
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-2">
+                                    <div class="metric-box">
+                                        <div class="metric-value font-monospace" id="estimatedBand">No words typed yet</div>
+                                        <div class="metric-label">Target Assessment</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Real-time Connectors Checklist -->
+                        <div class="col-md-4 mb-4">
+                            <div class="custom-card p-3 d-flex flex-column" style="height: 100%;">
+                                <h5 class="fw-bold mb-1 text-info"><i class="bi bi-check2-square me-1"></i> কানেক্টর চেকলিস্ট</h5>
+                                <p class="text-secondary small mb-3" style="font-size: 0.85rem;">আপনি লেখায় লিঙ্ক শব্দ ব্যবহার করলে এটি স্বয়ংক্রিয়ভাবে কাটাকুটি হয়ে যাবে। ক্লিক করে সরাসরি লেখায় ঢোকাতে পারেন:</p>
+                                
+                                <div class="checklist-container flex-grow-1" id="sandboxPhrasesChecklist" style="max-height: 480px; overflow-y: auto;">
+                                    <!-- Populated dynamically -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Details View Modal -->
+    <div class="modal fade" id="phraseDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header border-0 pb-0">
+                    <span class="badge bg-info text-capitalize" id="modalPhraseCat">Category</span>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-2 text-start">
+                    <h3 class="fw-extrabold text-info mb-2" id="modalPhraseWord">Furthermore</h3>
+                    <p class="text-secondary small" id="modalPhraseDesc">Description of usage</p>
+                    <hr class="border-secondary opacity-25">
+                    <div class="fw-bold mb-1 text-success"><i class="bi bi-chat-quote-fill me-1"></i> IELTS Example Sentence:</div>
+                    <div class="p-3 bg-secondary-subtle border rounded-3 italic" id="modalPhraseExample">Example sentence</div>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-secondary btn-sm rounded-3" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Databases -->
+    <script src="essays_part1.js"></script>
+    <script src="essays_part2.js"></script>
+    <script src="essays_part3.js"></script>
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
