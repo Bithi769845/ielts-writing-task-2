@@ -302,14 +302,14 @@ function loadActiveTopicPrompts() {
     const topic = topicsData[activeTopicKey];
     topic.prompts.forEach((p, idx) => {
         const div = document.createElement("div");
-        div.className = "p-3 border-bottom position-relative hover-bg";
+        div.className = "p-2 border-bottom position-relative hover-bg";
         div.style.cursor = "pointer";
         div.innerHTML = `
-            <div class="fw-semibold text-primary mb-1">${p.type}</div>
-            <div class="text-secondary small mb-2 text-truncate">${p.text}</div>
+            <div class="fw-semibold text-primary mb-1" style="font-size: 0.85rem;">${p.type}</div>
+            <div class="text-secondary mb-2 text-truncate" style="font-size: 0.78rem;" title="${p.text}">${p.text}</div>
             <div class="d-flex justify-content-between align-items-center">
-                <span class="badge bg-success-subtle text-success border">Full Answer + Vocab</span>
-                <button class="btn btn-sm btn-outline-info load-sandbox-btn">Select Prompt <i class="bi bi-arrow-right"></i></button>
+                <span class="badge bg-success-subtle text-success border" style="font-size: 0.68rem; padding: 0.15rem 0.35rem;">Full Answer + Vocab</span>
+                <button class="btn btn-sm btn-outline-info load-sandbox-btn" style="font-size: 0.68rem; padding: 0.15rem 0.35rem;">Select Prompt <i class="bi bi-arrow-right"></i></button>
             </div>
         `;
         div.querySelector(".load-sandbox-btn").onclick = (e) => {
@@ -371,26 +371,26 @@ function loadPromptIntoSandbox(promptText, topicKey, idx) {
 
         // Tab 2: Model Essay (highlighting words pre-wrapped)
         document.getElementById("tab-essay").innerHTML = `
-            <div class="animate-fade-in p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                    <h5 class="fw-bold text-success mb-0"><i class="bi bi-file-earmark-text-fill"></i> Model Answer (Band 7.5 - 8.0)</h5>
-                    <span class="badge bg-secondary-subtle text-secondary border font-monospace">Word count: ~270 words</span>
+            <div class="animate-fade-in p-1">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h6 class="fw-bold text-success mb-0" style="font-size: 0.95rem;"><i class="bi bi-file-earmark-text-fill"></i> Model Answer (Band 7.5 - 8.0)</h6>
+                    <span class="badge bg-secondary-subtle text-secondary border font-monospace" style="font-size: 0.72rem;">Word count: ~270 words</span>
                 </div>
-                <div class="p-3 bg-secondary-subtle border rounded-3 text-secondary lh-lg" style="white-space: pre-line; font-size: 1.05rem;">
+                <div class="p-2.5 bg-secondary-subtle border rounded-3 text-secondary lh-lg" style="white-space: pre-line; font-size: 0.92rem; line-height: 1.5;">
                     ${promptData.sampleAnswer}
                 </div>
-                <div class="mt-3 d-flex flex-wrap gap-3 small">
-                    <div><span class="highlight-connector px-2 py-1 me-1">Connector</span> Linking Phrases</div>
-                    <div><span class="highlight-vocab px-2 py-1 me-1">Vocabulary</span> Key Topic Words</div>
+                <div class="mt-2 d-flex flex-wrap gap-2 small" style="font-size: 0.78rem;">
+                    <div><span class="highlight-connector px-1.5 py-0.5 me-1" style="font-size: 0.75rem;">Connector</span> Linking Phrases</div>
+                    <div><span class="highlight-vocab px-1.5 py-0.5 me-1" style="font-size: 0.75rem;">Vocabulary</span> Key Topic Words</div>
                 </div>
             </div>
         `;
 
         // Tab 3: Essay Breakdown
         document.getElementById("tab-breakdown").innerHTML = `
-            <div class="animate-fade-in p-2">
-                <h5 class="fw-bold text-info mb-3"><i class="bi bi-diagram-3-fill"></i> Paragraph-by-Paragraph Analysis</h5>
-                <div class="text-secondary small lh-lg" style="white-space: pre-line;">
+            <div class="animate-fade-in p-1">
+                <h6 class="fw-bold text-info mb-2" style="font-size: 0.95rem;"><i class="bi bi-diagram-3-fill"></i> Paragraph-by-Paragraph Analysis</h6>
+                <div class="text-secondary lh-lg" style="white-space: pre-line; font-size: 0.88rem; line-height: 1.5;">
                     ${promptData.breakdown}
                 </div>
             </div>

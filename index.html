@@ -204,15 +204,15 @@
             <div class="row">
                 <!-- Left Sidebar: Topics and Prompts -->
                 <div class="col-lg-4 mb-4">
-                    <div class="custom-card p-3 mb-3">
-                        <h5 class="fw-bold mb-3 text-info"><i class="bi bi-list-task me-2"></i>১০টি প্রধান টপিক</h5>
+                    <div class="custom-card p-2 mb-3" style="height: auto;">
+                        <h6 class="fw-bold mb-2 text-info" style="font-size: 0.95rem; padding-left: 0.25rem; padding-top: 0.25rem;"><i class="bi bi-list-task me-2"></i>১০টি প্রধান টপিক</h6>
                         <div class="list-group list-group-custom" id="topicsListMenu">
                             <!-- Populated dynamically -->
                         </div>
                     </div>
 
-                    <div class="custom-card p-3" style="max-height: 400px; overflow-y: auto;">
-                        <h5 class="fw-bold mb-3 text-success"><i class="bi bi-question-circle me-2"></i>আইডিয়া ব্যাংক ও প্রম্পটসমূহ</h5>
+                    <div class="custom-card p-2" style="height: auto; max-height: 400px; overflow-y: auto;">
+                        <h6 class="fw-bold mb-2 text-success" style="font-size: 0.95rem; padding-left: 0.25rem; padding-top: 0.25rem;"><i class="bi bi-question-circle me-2"></i>আইডিয়া ব্যাংক ও প্রম্পটসমূহ</h6>
                         <div id="topicPromptsContainer">
                             <!-- Populated dynamically -->
                         </div>
@@ -221,18 +221,18 @@
 
                 <!-- Right Side: Sandbox writing and interactive guidance -->
                 <div class="col-lg-8">
-                    <div class="custom-card mb-4">
+                    <div class="custom-card mb-3" style="height: auto; padding: 1rem !important;">
                         <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
-                            <h4 class="fw-bold text-warning mb-0"><i class="bi bi-award-fill me-1"></i> Active Practice Prompt</h4>
-                            <span class="badge bg-primary text-capitalize px-3 py-2 fs-6 font-monospace" id="promptTypeDisplay">Opinion Essay</span>
+                            <h6 class="fw-bold text-warning mb-0" style="font-size: 0.95rem;"><i class="bi bi-award-fill me-1"></i> Active Practice Prompt</h6>
+                            <span class="badge bg-primary text-capitalize px-2 py-1" id="promptTypeDisplay" style="font-size: 0.75rem; font-family: monospace;">Opinion Essay</span>
                         </div>
-                        <p id="sandboxPromptDisplay" class="fw-semibold text-secondary p-3 bg-secondary-subtle border rounded-3 mb-0" style="font-size: 1.05rem; line-height: 1.5;">
+                        <p id="sandboxPromptDisplay" class="fw-semibold text-secondary p-2.5 bg-secondary-subtle border rounded-3 mb-0" style="font-size: 0.92rem; line-height: 1.45;">
                             Select a topic and prompt from the sidebar to load it here and begin.
                         </p>
                     </div>
 
                     <!-- Refactored Interactive Tabs Board -->
-                    <div class="custom-card mb-4" id="sandboxIdeasContainer">
+                    <div class="custom-card mb-3" id="sandboxIdeasContainer" style="height: auto; padding: 1rem !important;">
                         <!-- Navigation tabs -->
                         <ul class="nav nav-pills mb-3 flex-nowrap overflow-x-auto pb-1" id="sandboxInfoTabs" role="tablist" style="-webkit-overflow-scrolling: touch;">
                             <li class="nav-item" role="presentation">
@@ -260,19 +260,19 @@
                         <div class="tab-content" id="sandboxInfoTabsContent">
                             <!-- Brainstorm Tab -->
                             <div class="tab-pane fade show active" id="tab-brainstorm" role="tabpanel" aria-labelledby="tab-brainstorm-tab">
-                                <div class="text-center text-muted py-3">Select a prompt to view brainstorm ideas.</div>
+                                <div class="text-center text-muted py-2 small">Select a prompt to view brainstorm ideas.</div>
                             </div>
                             <!-- Model Essay Tab -->
                             <div class="tab-pane fade" id="tab-essay" role="tabpanel" aria-labelledby="tab-essay-tab">
-                                <div class="text-center text-muted py-3">Select a prompt to view the sample answer.</div>
+                                <div class="text-center text-muted py-2 small">Select a prompt to view the sample answer.</div>
                             </div>
                             <!-- Breakdown Tab -->
                             <div class="tab-pane fade" id="tab-breakdown" role="tabpanel" aria-labelledby="tab-breakdown-tab">
-                                <div class="text-center text-muted py-3">Select a prompt to view the structural breakdown.</div>
+                                <div class="text-center text-muted py-2 small">Select a prompt to view the structural breakdown.</div>
                             </div>
                             <!-- Vocab Bank Tab -->
                             <div class="tab-pane fade" id="tab-vocab" role="tabpanel" aria-labelledby="tab-vocab-tab">
-                                <div class="text-center text-muted py-3">Select a prompt to view the vocabulary list.</div>
+                                <div class="text-center text-muted py-2 small">Select a prompt to view the vocabulary list.</div>
                             </div>
                         </div>
                     </div>

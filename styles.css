@@ -167,19 +167,50 @@ body {
     }
 }
 
-/* Modern Tab buttons */
-.nav-pills .nav-link {
-    color: var(--text-secondary);
-    font-weight: 600;
-    border-radius: 10px;
-    padding: 0.6rem 1.2rem;
-    border: 1px solid transparent;
+/* Modern Tab buttons - Styled as a Segmented Control */
+#sandboxInfoTabs {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 4px;
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
 }
 
-.nav-pills .nav-link.active {
-    background-color: var(--accent-glow);
-    color: var(--accent-color);
-    border-color: rgba(6, 182, 212, 0.3);
+#sandboxInfoTabs .nav-item {
+    flex: 1;
+    min-width: fit-content;
+}
+
+#sandboxInfoTabs .nav-link {
+    width: 100%;
+    text-align: center;
+    border-radius: 8px;
+    padding: 0.45rem 0.6rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: transparent;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    transition: all 0.2s ease;
+}
+
+#sandboxInfoTabs .nav-link:hover {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+#sandboxInfoTabs .nav-link.active {
+    background-color: var(--bg-card);
+    color: var(--accent-color) !important;
+    border-color: var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
 /* Highlighting in Answers */
@@ -333,13 +364,14 @@ body {
     font-weight: 700;
     color: var(--accent-color);
     border-bottom: 2px solid var(--border-color);
-    padding: 0.75rem;
+    padding: 0.5rem 0.6rem;
+    font-size: 0.85rem;
 }
 
 .sandbox-vocab-table td {
-    padding: 0.75rem;
+    padding: 0.5rem 0.6rem;
     border-bottom: 1px solid var(--border-color);
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     vertical-align: middle;
 }
 
@@ -350,7 +382,8 @@ body {
     color: var(--text-primary);
     cursor: pointer;
     font-weight: 600;
-    padding: 0.75rem 1rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.85rem;
 }
 
 .list-group-custom .list-group-item:hover {
@@ -380,6 +413,28 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: var(--text-secondary);
+}
+
+/* Custom Hover Background and padding for sidebar prompt items */
+.hover-bg {
+    transition: background-color 0.2s ease;
+}
+.hover-bg:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+[data-theme="light"] .hover-bg:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.pro-con-header {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.pro-list, .con-list {
+    font-size: 0.85rem;
+    padding-left: 1.2rem;
+    line-height: 1.5;
 }
 
 /* Float animations */
