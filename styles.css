@@ -376,14 +376,24 @@ body {
 }
 
 /* Sidebar structure navigation list */
+#topicsListMenu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+}
+
 .list-group-custom .list-group-item {
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
     color: var(--text-primary);
     cursor: pointer;
     font-weight: 600;
-    padding: 0.45rem 0.75rem;
-    font-size: 0.85rem;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.82rem;
+    border-radius: 8px !important;
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
 }
 
 .list-group-custom .list-group-item:hover {

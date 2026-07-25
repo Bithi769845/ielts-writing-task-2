@@ -370,11 +370,14 @@ function loadPromptIntoSandbox(promptText, topicKey, idx) {
         `;
 
         // Tab 2: Model Essay (highlighting words pre-wrapped)
+        const cleanEssayText = promptData.sampleAnswer.replace(/<[^>]*>/g, ' ');
+        const actualWordCount = cleanEssayText.trim().split(/\s+/).filter(w => w.length > 0).length;
+
         document.getElementById("tab-essay").innerHTML = `
             <div class="animate-fade-in p-1">
                 <div class="d-flex justify-content-between align-items-center mb-2">
                     <h6 class="fw-bold text-success mb-0" style="font-size: 0.95rem;"><i class="bi bi-file-earmark-text-fill"></i> Model Answer (Band 7.5 - 8.0)</h6>
-                    <span class="badge bg-secondary-subtle text-secondary border font-monospace" style="font-size: 0.72rem;">Word count: ~270 words</span>
+                    <span class="badge bg-secondary-subtle text-secondary border font-monospace" style="font-size: 0.72rem;">Word count: ${actualWordCount} words</span>
                 </div>
                 <div class="p-2.5 bg-secondary-subtle border rounded-3 text-secondary lh-lg" style="white-space: pre-line; font-size: 0.92rem; line-height: 1.5;">
                     ${promptData.sampleAnswer}
